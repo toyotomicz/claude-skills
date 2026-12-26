@@ -8,7 +8,7 @@ A = (Path(__file__).resolve().parent.parent / 'assets').as_uri()
 BARVY = ['#1f4fd8', '#0b7748', '#b0206a', '#6237c4', '#00707e', '#a84600']
 FRAZE = ['pojďme', 'ponořme', 'představ si, že', 'gratul', 'jednoduše řečeno', 'jinými slovy', 'klíčov', 'je důležité si uvědomit',
          'důležité je', 'nejen', 'v dnešní', 'hraje roli', 'zásadní roli', 'skvěl', 'neboj', 'zvládneš', 'háček', 'a to je celé', 'kouzlo',
-         'zní to', 'tajemství', 'superschopnost', 'na závěr', 'shrňme', 'není to jen', '—', ' – ']
+         'zní to', 'tajemství', 'superschopnost', 'na závěr', 'shrňme', 'není to jen', 'v podstatě', 'jak už bylo', 'jinak řečeno', 'je dobré vědět', 'to znamená, že', '—', ' – ']
 
 def nbsp(h):
     out, skip = [], 0
@@ -77,6 +77,9 @@ def main():
         kap.append(dict(h=h, t=html.unescape(re.sub('<[^>]+>', '', m[1])).strip(), c=BARVY[len(kap) % len(BARVY)], f=f))
         txt = re.sub(r'<svg.*?</svg>|<pre.*?</pre>|<[^>]+>', ' ', h, flags=re.S).lower()
         hit = [x for x in FRAZE if x in txt]
+        for o in re.findall(r'<p\b[^>]*>(.*?)</p>', h, re.S):
+            n = len(re.sub(r'<[^>]+>|\\\(.*?\\\)', ' ', o).split())
+            if n > 60: print(f'DLOUHÉ {os.path.basename(f)}: {n} slov: {html.unescape(re.sub("<[^>]+>", "", o)).strip()[:60]}…')
         if hit: print(f'STYL {os.path.basename(f)}: zkontroluj {hit}')
     if not kap: sys.exit('žádné kapitoly NN-*.html')
     src = os.path.abspath(os.path.join(a.slozka, '_cele.html')); strany = {}
