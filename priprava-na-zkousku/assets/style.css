@@ -1,0 +1,41 @@
+/* --c = barva tématu, nastavuje ji build.py. Barva má vždy funkci: téma, zdroj, zapamatovat. */
+*{box-sizing:border-box}
+html{font:11.5pt/1.52 "Atk","DejaVu Sans",sans-serif;color:#17181c;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+body{margin:0}
+.k{--c:#1f4fd8;--t:color-mix(in srgb,var(--c) 9%,#fff);--t2:color-mix(in srgb,var(--c) 22%,#fff);break-before:page}
+.k:first-child{break-before:auto}
+header{background:var(--c);color:#fff;padding:9mm 9mm 8mm;margin:0 0 6mm}
+header h1{font-size:29pt;line-height:1.08;font-weight:800;letter-spacing:-.015em;margin:0 0 3mm;text-wrap:balance}
+header p{font-size:13pt;line-height:1.42;margin:0;text-wrap:pretty}
+p{margin:0 0 2.6mm;text-wrap:pretty;break-inside:avoid}
+h2{font-size:17pt;line-height:1.2;font-weight:800;color:var(--c);margin:7mm 0 1.8mm;letter-spacing:-.01em;break-after:avoid}
+h3{font-size:12pt;line-height:1.3;font-weight:700;margin:4.5mm 0 1.2mm;break-after:avoid}
+b,strong{font-weight:700}
+mark{background:#ffe34d;color:inherit;padding:.2mm .9mm;margin:0 -.4mm;font-weight:700;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+ul,ol{margin:0 0 3mm;padding-left:6mm}li{margin-bottom:1mm;break-inside:avoid}
+code,pre{font-family:"Scp",monospace;font-size:.92em}
+pre{background:var(--t);padding:3mm 4mm;margin:1mm 0 3mm;font-size:9.5pt;line-height:1.45;white-space:pre-wrap;break-inside:avoid}
+.katex{font-size:1.08em}.katex .text,.katex .text *{font-family:"Atk",sans-serif!important}
+.katex-display{margin:2mm 0 3.2mm;text-align:left}.katex-display>.katex{text-align:left;font-size:1.22em}
+table{border-collapse:collapse;width:100%;font-size:10.5pt;line-height:1.4;margin:1mm 0 3.5mm}
+th{text-align:left;background:var(--t2);padding:1.3mm 2.5mm;font-weight:700}
+td{padding:1.4mm 2.5mm;vertical-align:top;border-bottom:.2mm solid var(--t2)}
+table,tr,figure,.keep{break-inside:avoid}
+tr:nth-last-child(-n+2){break-before:avoid}
+table.trace th:not(:first-child),table.trace td:not(:first-child){text-align:center}
+td.hit{background:#ffe34d;font-weight:700}
+figure{margin:2mm 0 3.5mm}figure svg,figure img{display:block;width:100%;max-width:150mm;height:auto;margin:0 auto}
+figcaption{font-size:9.5pt;color:#5a5d66;margin-top:1mm}
+svg text{font-family:"Atk","DejaVu Sans",sans-serif}
+.uloha{background:var(--t);padding:4mm 6mm 2.5mm;margin:6mm 0 4mm;position:relative;break-inside:avoid}
+.uloha h2{margin:0 0 1.5mm}
+.uloha ol.vedle{display:flex;gap:11mm;padding-left:5mm}
+.chyba{border:.5mm solid #17181c;padding:2.6mm 4mm 1mm;margin:1mm .4mm 3mm 0;break-inside:avoid}
+.qa{break-before:page}.qa h2{margin:0 0 2mm}
+.qa table{font-size:10.5pt}.qa td{border-bottom:.6mm solid #fff;padding:1.9mm 4mm 1.9mm 3mm}
+.qa td:first-child{width:45%;font-weight:700;border-bottom:.2mm solid var(--t2)}
+.qa td:last-child{background:var(--t);padding-left:4mm}
+.obsah{list-style:none;padding:0;margin:0}
+.obsah li{display:flex;align-items:baseline;gap:3mm;margin:0;padding:1.8mm 0;border-bottom:.2mm solid #d6d8de;break-inside:avoid}
+.obsah a{color:inherit;text-decoration:none;font-weight:700;flex:1}.obsah i{width:4mm;height:4mm;background:var(--c);flex:none;align-self:center}
+.obsah small{font-size:9.5pt;color:#5a5d66}.obsah b{font-variant-numeric:tabular-nums}
