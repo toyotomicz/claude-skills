@@ -34,7 +34,7 @@ Pracuj sám, bez subagentů. Kdyby byly nutné, jen na modelu Sonnet nebo nižš
 - Jsou okruhy: jedna kapitola na okruh, příbuzné spoj. Každý okruh musí jít v názvech kapitol dohledat.
 - Nejsou okruhy: seřaď témata tak, aby každé stavělo na předchozích. Pořadí přednášek drž jen tehdy, když to splňuje.
 - Co se opakuje ve více přednáškách, je v materiálu jednou.
-- Rozsah určuje látka, ne počet stran. Všechno z přednášek v materiálu musí být, kvůli délce nic nevynechávej a neptej se, jestli zkrátit. Zároveň ale piš co nejmíň slovy, viz Stručnost.
+- Rozsah určuje látka, ne počet stran. Kvůli délce nic nevynechávej a neptej se, jestli zkrátit.
 - Než začneš psát, udělej si ze všech přednášek seznam pojmů, definic, vzorců, postupů a výčtů se slajdy. Podle něj na konci ověříš, že nic nechybí. U velkého předmětu piš po kapitolách a poslední kapitoly nesmí být stručnější než první.
 
 Lehká krátká témata slučuj do jedné kapitoly, každé pod vlastním `<h2>`, aby nevznikaly poloprázdné strany.
@@ -43,138 +43,65 @@ Lehká krátká témata slučuj do jedné kapitoly, každé pod vlastním `<h2>`
 
 Každou kapitolu ulož jako `kapitoly/NN-nazev.html`. Technický zápis je v části Prvky.
 
-U každého tématu se nejdřív rozhodni, **čím se dá nejlíp pochopit**, a podle toho kapitolu postav. Kapitoly nemají vypadat všechny stejně. Možnosti, ze kterých vybírat, kombinovat je a vymýšlet další:
+Student chce mít **koncepty vysvětlené ke zkoušce a kolem nich nic**. Materiál je sled konceptů. U každého se dozví, co to je, jak to funguje a proč, tak aby to pochopil a uměl to u zkoušky říct vlastními slovy.
 
-- jeden příklad, který se celou kapitolou postupně rozvíjí
-- něco, co nefunguje, a postupná oprava, až z ní vyjde probíraná metoda
-- srovnání dvou podobných věcí na stejném zadání
-- průchod algoritmem nebo protokolem krok po kroku
-- velké schéma, které se po částech vysvětlí
-- skutečná situace nebo chyba z praxe, popsaná krátce
-- odvození vzorce z toho, co má měřit
-- časová osa, rozhodovací strom, mapa vztahů, tabulka
+### Jeden koncept
 
-Příklady ber z oboru a z běžného života a střídej je. Stejně tak kresli různá schémata podle toho, co má být vidět, ne pořád krabičky se šipkami.
+Každý koncept má nadpis `<h3>` se svým názvem a pod ním jen tohle:
 
-Pevné je jen tohle:
+1. **Co to je.** První věta je přesná odpověď na otázku „co je X?“, jakou by zkoušející uznal, ale řečená normální češtinou. Odborný termín z přednášky v ní zůstává.
+2. **Jak to funguje a proč.** Dvě až čtyři věty, číslované kroky nebo schéma. Důvod řekni u toho, co není zřejmé, protože co člověk chápe, to si nemusí biflovat.
+3. **Příklad,** když bez něj není jasné, jak to vypadá v praxi. Jeden, co nejmenší, s konkrétními hodnotami.
+4. **Rozdíl** proti pojmu, se kterým se plete, když takový je. Jedna věta.
+5. **Formální definice nebo vzorec,** když ho přednáška má, s významem symbolů.
 
-1. **Hlavička** s jednou až třemi větami, co to je.
-2. **Čtenář se dozví, k čemu to je**, dřív než přijde formální definice. Každý pojem je vysvětlený dřív, než se použije.
-3. **Co se počítá nebo provádí, má vyřešený příklad** s konkrétními čísly. Výpočet ověř spuštěním kódu. K počítání a postupům přidej i úlohu, řešení dej až za otázky k opakování.
-4. **Co se plete**, jen kde to u tématu opravdu hrozí: podobné pojmy a časté omyly, u každého jak je to správně a proč. Nadpis i text jsou obecné, bez zmínky o testu nebo typu zkoušky.
-5. **Otázky k opakování** na konci: vlevo otázka, vpravo krátká odpověď. Musí pokrýt všechno, co je z kapitoly potřeba umět, protože vybavování z paměti učí víc než další čtení. Žádné samostatné shrnutí se stejným obsahem. Jen nadpis a tabulka: žádný návod, jak se učit, žádná zaškrtávátka ani plán opakování.
-6. **Návrat ke starší látce** od druhé kapitoly dál, viz níže.
+Body 3 až 5 vynech, když k ničemu nejsou. Nepiš jejich názvy jako nadpisy. Těžký koncept dostane víc kroků nebo větší příklad, ne víc řečí.
 
-Poslední soubor `99-den-pred-zkouskou.html` je stručný přehled navíc, nic nenahrazuje: vzorce, výčty a záměny z celého předmětu a 10 až 15 otázek napříč tématy, u každé číslo nebo název kapitoly.
+| | |
+|---|---|
+| Suše, nedá se pochopit | Deadlock je stav, kdy množina procesů čeká na událost, kterou může vyvolat pouze jiný proces z této množiny. |
+| Kecy kolem | Určitě to znáš z křižovatky, kde čtyři auta čekají jedno na druhé a nikdo se nehne. Přesně tohle se může stát i v počítači. Je to velký problém, protože se program zasekne. Pojďme se podívat, jak k tomu dojde. |
+| Dobře | **Deadlock** je stav, kdy procesy čekají navzájem na sebe, takže nepokračuje žádný z nich. Proces A drží zámek 1 a chce zámek 2, proces B drží zámek 2 a chce zámek 1. Ani jeden svůj zámek nepustí, dokud nedostane ten druhý, a tím se zaseknou oba. Když všichni zamykají ve stejném pořadí, nastat nemůže. |
 
-Výčty bez hloubky (druhy, výhody, nástroje) patří do krátké tabulky nebo rovnou do otázek. Nerozepisuj je do odstavců, ale uveď je celé.
+### Co v textu být nesmí
 
-### Obsah drž podle přednášek
+- úvody, motivační odstavce, příběhy a řečnické otázky; k čemu koncept je, řekne půl věty v jeho vysvětlení
+- přirovnání k běžnému životu, když jde ukázat skutečný příklad z oboru
+- ohlašování, co přijde, a shrnování, co bylo
+- totéž podruhé jinými slovy, převyprávění obrázku, tabulky nebo vzorce
+- vycpávky („v podstatě“, „to znamená, že“, „je důležité si uvědomit“), povzbuzování, efektní nadpisy, pomlčky mezi větami
+- obecné řeči, které by seděly na jakékoli téma („hraje důležitou roli v moderních systémech“)
+- rady, jak se učit
 
-Přednášky určují, co se probírá. Nepřidávej novou látku, aktualizace ani literaturu. Přidej k ní jen takové vysvětlení, příklad nebo schéma, bez kterého by se nedala pochopit.
+Odstavec má nejvýš čtyři věty a 60 slov. Po napsání kapitoly ji projdi a u každé věty se zeptej, jestli z ní může být otázka u zkoušky nebo jestli bez ní něco nejde pochopit. Když ani jedno, smaž ji.
 
-V materiálu nikde neuváděj, odkud informace je: žádná čísla slajdů a přednášek, žádné „podle slajdu“ ani „mimo slajdy“. Čísla slajdů si drž jen v pracovním seznamu pojmů kvůli kontrole.
+### Co v něm být musí
 
-Zjevnou chybu v přednášce uveď v `<div class="chyba">` i se správnou verzí, ať student ví, proč se to liší. Když okruh v přednáškách není, napiš jednu větu, že chybí, a nedomýšlej ho.
+- **Všechno z přednášek.** Stručnost znamená míň slov, ne míň látky. Podle seznamu pojmů ověř, že žádný nechybí.
+- **Srozumitelnost.** Pojem vysvětli dřív, než ho použiješ. Věty spojuj přes „protože“, „takže“, „jenže“. Přečti si to jako někdo, kdo na přednášce nebyl, a doplň, kde by se zeptal „proč?“.
+- **Správnost.** Jednodušší věta nesmí říkat něco jiného než definice. Termíny drž stejné jako přednášející, i anglické.
+- **Výčty celé,** v tabulce nebo seznamu, u každé položky pár slov, co znamená.
 
-### Jak vysvětlit koncept
+Nepřidávej novou látku, aktualizace ani literaturu. Neuváděj, odkud informace je, ani čísla slajdů. Zjevnou chybu v přednášce uveď v `<div class="chyba">` i se správnou verzí. Když okruh v přednáškách není, napiš jednu větu, že chybí.
 
-Tohle je hlavní účel materiálu. Student má koncept po přečtení umět vlastními slovy vysvětlit někomu jinému. Těžký koncept proto odpoví na otázky níže, na většinu z nich jednou větou. Lehkému stačí myšlenka, krátký příklad a přesná definice:
+### Podoba kapitoly
 
-1. **Jaký problém řeší?** Co by bylo špatně nebo by nešlo bez něj.
-2. **Jaká je hlavní myšlenka?** Jednou nebo dvěma větami, bez termínů, které ještě nezazněly.
-3. **Jak to funguje na konkrétním případu?** Jeden malý příklad s opravdovými hodnotami, dotažený do konce. Druhý jen tehdy, když ukáže něco jiného.
-4. **Proč to funguje a proč je to udělané takhle?** Důvod u podmínek a kroků, které nejsou zřejmé.
-5. **Jak zní přesně?** Definice nebo vzorec, a každá jeho část propojená s příkladem.
-6. **Od čeho to odlišit a kdy to neplatí?** Nejbližší podobný pojem vedle sebe na stejném příkladu.
+1. **Hlavička:** název a jedna věta, co téma je.
+2. **Koncepty** v pořadí, ve kterém na sebe navazují, seskupené pod `<h2>`. Formu vol podle látky: srovnání do tabulky, postup do kroků, vztahy a stavy do schématu, výpočet jako vyřešený příklad. Kapitoly proto nemusí vypadat stejně.
+3. **Vyřešený příklad** u všeho, co se počítá nebo provádí. Výsledek ověř spuštěním kódu. K němu jedna úloha, řešení je až za otázkami.
+4. **Co se plete,** jen když je takových věcí víc: tabulka, jak to je správně.
+5. **Otázky k opakování:** tabulka, vlevo otázka tak, jak by ji položil zkoušející, vpravo krátká odpověď. Pokryjí všechno, co je z kapitoly potřeba umět. Žádný návod ani zaškrtávátka.
+6. **Z dřívějších kapitol,** od druhé kapitoly: tři až pět otázek na starší látku, z minulé kapitoly i ze starších, položených jinak než poprvé. Na konci odpovědi je v závorce název kapitoly. Hlídej si, co se už vrátilo, ať se dostane na všechno důležité. V textu starší pojem připomeň, jen když na něj nový přímo navazuje.
 
-Nejsou to nadpisy ani šablona, text má plynout. Na jeden koncept se soustřeď, dokud není hotový, teprve pak přejdi na další.
-
-**Aby si to zapamatoval:**
-
-- Navazuj nový pojem na to, co už v materiálu bylo, a řekni jak.
-- Dej konceptu něco, čeho se paměť chytí: jeden výrazný příklad, obrázek, kontrast dvou věcí nebo důvod názvu („živost, protože systém pořád něco dělá“). Mnemotechniku jen u výčtů, které nejde odvodit.
-- U výčtů ukaž logiku, podle které jdou poskládat, místo holého seznamu.
-- Vrať se ke stejnému příkladu, když přijde navazující koncept.
-
-### Návrat ke starší látce
-
-Co se jednou naučí a už se neobjeví, to se do zkoušky zapomene. Starší látka se proto v dalších kapitolách vrací dvěma způsoby:
-
-- **V textu**, kde na ni nová věc navazuje nebo se s ní plete. Připomeň ji jednou větou a hned ji použij. Když souvislost není, nevymýšlej ji.
-- **V otázkách.** Pod otázky k opakování dej `<h3>Z dřívějších kapitol</h3>` a druhou tabulku se třemi až pěti otázkami. Míchej minulou kapitolu s těmi, které jsou několik kapitol zpátky, a přednost dej těžkým věcem a záměnám. Otázku polož jinak než poprvé, nejlíp na novém případu nebo ve srovnání s dnešním tématem, aby nešlo jen poznat zapamatovanou větu. Na konec odpovědi dej do závorky název kapitoly.
-
-Veď si seznam, co se už vrátilo, ať se během materiálu dostane na všechny důležité koncepty a neopakují se pořád tytéž.
-
-### Otázka na začátku tématu
-
-Kdo si nejdřív tipne, čte pak pozorněji, protože čeká na odpověď. Téma proto může začít konkrétní situací, která přirozeně končí otázkou, a výklad na ni odpoví.
-
-- Je to obyčejný odstavec a první věta výkladu. Bez rámečku, bez nadpisu, bez „zkus si tipnout“ a „než budeš číst dál“.
-- Jde odpovědět selským rozumem nebo z předchozích kapitol, bez znalosti nového pojmu. Nejlepší je taková, kde první tip bývá vedle.
-- Další odstavec na ni opravdu odpoví a řekne proč. Hlavička kapitoly odpověď neprozradí.
-- Použij ji jen tam, kde se sama nabízí, zhruba u každého druhého až třetího tématu. Kde by byla nucená, začni rovnou výkladem.
-
-Dobře: „Dvě vlákna najednou zvýší stejnou proměnnou o jedničku. Na začátku je v ní nula. Co v ní bude na konci?“ Výklad pak ukáže, že to může být 2, ale i 1, a proč.
-Špatně: „Víš, co je to souběh?“ (bez znalosti pojmu nejde odpovědět) nebo „Proč je to tak důležité?“ (otázka pro efekt).
+Poslední soubor `99-den-pred-zkouskou.html` je přehled vzorců, výčtů a záměn z celého předmětu a 10 až 15 otázek napříč tématy s názvem kapitoly.
 
 ### Schémata
 
-Text a obrázek mají fungovat jako jedna věc, ať čtenář nemusí přeskakovat očima a párovat si je.
-
-- Popisky piš přímo k částem obrázku, ne do legendy pod ním ani jako čísla vysvětlená jinde.
-- Obrázek patří hned k odstavci, který ho vysvětluje, na stejnou stranu. Text používá stejná slova jako popisky.
-- Jedno schéma ukazuje jednu myšlenku. Složité nakresli postupně ve dvou až třech krocích a v každém zvýrazni, co přibylo.
-- Zvýrazni barvou to, o čem je právě řeč, zbytek nech neutrální. Barva nesmí být jediné rozlišení, kvůli černobílému tisku.
-- Žádné ozdobné obrázky. Když schéma neukáže víc než věta, vynech ho.
-
-### Stručnost
-
-Student výslovně řekl, že materiál byl hrozně ukecaný. Chce to pochopit napoprvé, ale z co nejmenšího počtu slov. Látka se nevynechává, škrtají se slova kolem ní.
-
-- **Odstavec má dvě až čtyři krátké věty** a jednu myšlenku. Nad 60 slov ho zkrať nebo rozděl.
-- **Každou věc řekni jednou.** Neopakuj ji jinými slovy, neoznamuj, co přijde, a neshrnuj, co bylo.
-- **Rovnou k jádru.** Úvodní situace jsou jedna až dvě věty, ne příběh.
-- **Co jde ukázat, nepopisuj.** Postup patří do číslovaných kroků, srovnání do tabulky, vztahy do schématu. Text k nim řekne jen to, co z nich není vidět.
-- **Co je na obrázku nebo ve vzorci, znovu nepřevyprávěj.** U vzorce vysvětli symboly a smysl, ne každý znak větou.
-- **Žádné vycpávky:** „v podstatě“, „jak už bylo řečeno“, „jinak řečeno“, „je dobré vědět, že“, „to znamená, že“.
-
-| Ukecaně | Stručně |
-|---|---|
-| Když máš zásobník, tak si ho můžeš představit jako hromádku talířů, kde vždycky přidáváš nahoru a taky vždycky bereš shora. To znamená, že ten talíř, který jsi tam dal jako poslední, půjde pryč jako první. Tomuhle principu se říká LIFO. | Ze zásobníku vždy odebíráš to, co jsi vložil naposled (LIFO). Proto se hodí na volání funkcí: skončit musí nejdřív ta, která se zavolala poslední. |
-
-Po napsání každé kapitoly ji projdi znovu a škrtej. U každé věty se zeptej, co by čtenáři chybělo bez ní. Když nic, smaž ji. Obvykle jde pryč třetina slov. Pak ověř podle seznamu pojmů, že nezmizela žádná látka.
-
-### Jak psát
-
-Piš tak, jak by to spolužák, který tomu rozumí, vysvětloval druhému u stolu: krátkými větami, v souvislostech a normální češtinou. Cílem je, aby to čtenář pochopil napoprvé. Suchý sled definic je stejná chyba jako AI omáčka.
-
-**Aby se to dalo pochopit:**
-
-- Začni situací nebo problémem, který čtenář zná nebo si ho umí hned představit. Pojem přijde jako odpověď na něj.
-- Říkej proč, stačí půl věty. Důvod patří k tomu, co není zřejmé: co by se stalo, kdyby to tam nebylo. „Z každého stavu musí vést přechod“ se zapomene, „protože cesta má být nekonečná a jinak by se někde zasekla“ ne.
-- Věty na sebe navazují přes „takže“, „protože“, „jenže“, „kdyby“. Když jde pořadí vět prohodit a nic se nestane, je to výčet, ne vysvětlení.
-- Nepřeskakuj kroky, na kterých výklad stojí. Co student magisterského studia zná, nevysvětluj.
-- Kde se lidi obvykle zamotají, řekni to rovnou a ukaž, jak si to srovnat.
-- Oslov čtenáře („máš“, „dostaneš“, „všimni si“), když to větu zjednoduší. Činný rod místo trpného: „automat přečte stav“, ne „stav je načten“.
-- Přirovnání použij, když opravdu sedí a pomůže. Řekni, kde přestává platit.
-- Vzorec přelož do věty a řekni, co se stane, když se některá část zvětší nebo změní.
-
-**Aby to bylo správně:** lidské vysvětlení nesmí být nepřesné. Po vysvětlení vždy uveď přesnou definici nebo zápis tak, jak ho má přednášející, protože ten chce slyšet u zkoušky. Zjednodušení, které neplatí vždy, označ. Po dopsání si u každého odstavce ověř, že neříká něco jiného než definice.
-
-**Aby to neznělo jako AI:** žádné uvítání a povzbuzování, žádné „klíčové je“, „je důležité si uvědomit“, „není to jen X, ale i Y“, žádné efektní nadpisy („Kouzlo cyklu“), otázky pro efekt (otázka na začátku tématu podle pravidel výše je v pořádku), trojice pro rytmus, shrnující tečka na konci odstavce ani pomlčky mezi větami.
-
-Odborné termíny drž stejné jako přednášející, i anglické.
-
-| | Ukázka |
-|---|---|
-| Roboticky | Normalizace je proces dekompozice relací za účelem eliminace redundance. |
-| AI omáčka | Představ si databázi jako knihovnu! Normalizace je klíčem k pořádku. |
-| Dobře | Když máš u každé objednávky opsanou i adresu zákazníka, musíš ji při stěhování změnit na všech místech. Jedno přehlédneš a v databázi jsou dvě různé adresy. Normalizace proto tabulku rozdělí: adresa je jednou u zákazníka a objednávka na něj jen odkazuje. |
-
-Hutně piš jen v tabulkách, v otázkách k opakování a v přehledu na den před zkouškou. Tam už čtenář látku chápe a potřebuje ji rychle projít.
-
-Test před odevzdáním: přečti si vysvětlení jako někdo, kdo na přednášce nebyl. Kde by se zeptal „a proč?“ nebo „co to znamená?“, tam doplň odpověď.
+- Popisky piš přímo k částem obrázku, ne do legendy. Text používá stejná slova.
+- Schéma patří hned ke konceptu, který ukazuje, na stejnou stranu.
+- Jedno schéma ukazuje jednu věc. Složité nakresli postupně a zvýrazni, co přibylo.
+- Barva nesmí být jediné rozlišení, kvůli černobílému tisku.
+- Když schéma neukáže víc než věta, vynech ho.
 
 ### Prvky
 
@@ -182,7 +109,8 @@ Kostra ukazuje jen zápis, ne obsah ani pořadí:
 
 ```html
 <header><h1>Název</h1><p>O co jde.</p></header>
-<h2>Nadpis</h2>
+<h2>Skupina konceptů</h2>
+<h3>Koncept</h3>
 <p>Text, <mark>pojem</mark>, vzorec \(x^2\).</p>
 <figure><svg viewBox="0 0 570 200">…</svg></figure>
 <section class="uloha"><h2>Úloha</h2><p>…</p></section>

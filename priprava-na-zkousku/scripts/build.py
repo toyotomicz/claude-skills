@@ -6,7 +6,7 @@ from pathlib import Path
 sys.stdout.reconfigure(encoding='utf-8')
 A = (Path(__file__).resolve().parent.parent / 'assets').as_uri()
 BARVY = ['#1f4fd8', '#0b7748', '#b0206a', '#6237c4', '#00707e', '#a84600']
-FRAZE = ['pojďme', 'ponořme', 'představ si, že', 'gratul', 'jednoduše řečeno', 'jinými slovy', 'klíčov', 'je důležité si uvědomit',
+FRAZE = ['pojďme', 'ponořme', 'představ si', 'určitě znáš', 'možná tě napad', 'podíváme se', 'ukážeme si', 'v této kapitole', 'v následující', 'gratul', 'jednoduše řečeno', 'jinými slovy', 'klíčov', 'je důležité si uvědomit',
          'důležité je', 'nejen', 'v dnešní', 'hraje roli', 'zásadní roli', 'skvěl', 'neboj', 'zvládneš', 'háček', 'a to je celé', 'kouzlo',
          'zní to', 'tajemství', 'superschopnost', 'na závěr', 'shrňme', 'není to jen', 'v podstatě', 'jak už bylo', 'jinak řečeno', 'je dobré vědět', 'to znamená, že', '—', ' – ']
 
